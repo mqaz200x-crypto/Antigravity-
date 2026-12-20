@@ -69,7 +69,7 @@ class MainActivity : Activity() {
         page.orientation = LinearLayout.VERTICAL
         scrollView.addView(
             page,
-            ScrollView.LayoutParams(
+            ViewGroup.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT,
                 ViewGroup.LayoutParams.WRAP_CONTENT
             )
@@ -130,7 +130,7 @@ class MainActivity : Activity() {
 
         addSectionLabel(page, "KHÓA CÀI ĐẶT")
         keyInput = EditText(this)
-        keyInput.singleLine = true
+        keyInput.setSingleLine(true)
         keyInput.textSize = 15f
         keyInput.setTextColor(Color.WHITE)
         keyInput.setHintTextColor(mutedColor)
